@@ -196,73 +196,102 @@
 
       <div class="policy-content">
         <p>
-          This privacy policy applies to the D Gallery app for Android,
-          provided by Dana (the "Service Provider").
+          This Privacy Policy applies to D Gallery, an offline-first photo
+          and video gallery and non-AI media editor developed by Challa Dana
+          Reddy.
         </p>
 
-        <h3>Information Collection and Use</h3>
+        <h3>1. Overview</h3>
         <p>
-          D Gallery is an offline gallery app. It accesses media stored on
-          your device to provide its gallery features. Depending on your
-          Android version, the app may ask for permission to access photos,
-          videos, or other media. You can review or change these permissions
-          in your device settings.
-        </p>
-        <p>
-          The app does not collect or transmit your personal information or
-          media to the Service Provider's servers. D Gallery does not require
-          an account.
+          We respect your privacy and are committed to keeping your personal
+          media under your control. All photos, videos, albums, edits, and
+          metadata remain on your device. D Gallery does not upload, transmit,
+          sell, or share your photos, videos, or personal information with
+          remote servers or third parties.
         </p>
 
-        <h3>Cookies and Tracking Technologies</h3>
+        <h3>2. Information We Access and How It Is Used</h3>
         <p>
-          D Gallery does not use cookies. Media access is performed locally
-          on your device.
+          To provide gallery, playback, and editing features, D Gallery
+          accesses the following data locally on your device only:
         </p>
+        <ul>
+          <li>
+            <strong>Photos and videos (MediaStore / storage permissions):</strong>
+            Used to display your library, organize items into albums and
+            timelines, play videos locally, apply non-AI edits such as crop,
+            rotate, flip, color and tone adjustments, filters, drawing, text,
+            and stickers, and save edited images or copies to your device.
+          </li>
+          <li>
+            <strong>EXIF and media metadata:</strong>
+            Read locally to display capture dates, dimensions, orientation,
+            and file details. Metadata is preserved when saving edited media
+            where supported.
+          </li>
+          <li>
+            <strong>Trash / bin operations:</strong>
+            On Android 11 (API 30) and above, when you choose to delete media,
+            D Gallery uses the Android system
+            <code>MediaStore.createTrashRequest</code> workflow so you can
+            confirm moving items to or restoring them from your device's
+            system Trash.
+          </li>
+          <li>
+            <strong>Local app database and preferences (Room / DataStore):</strong>
+            Non-sensitive preferences, such as theme and layout preferences,
+            and local edit recipes or history are stored in the app's private
+            storage on your device.
+          </li>
+        </ul>
 
-        <h3>Third Party Access</h3>
+        <h3>3. Data Collection, Transmission, and AI Processing</h3>
+        <ul>
+          <li><strong>No cloud uploads:</strong> Your media files are never uploaded to external servers.</li>
+          <li><strong>No account required:</strong> D Gallery does not require sign-in, registration, or an online profile.</li>
+          <li><strong>No AI or generative processing:</strong> D Gallery uses standard on-device image processing only. It does not send photos to third-party AI services, cloud enhancers, or model-training pipelines.</li>
+          <li><strong>No advertising or behavioral tracking:</strong> D Gallery does not include third-party advertising SDKs, behavioral analytics, or cross-app tracking. If this changes in a future version, this policy will be updated.</li>
+        </ul>
+
+        <h3>4. Permissions Required</h3>
+        <ul>
+          <li><strong>READ_MEDIA_IMAGES and READ_MEDIA_VIDEO (Android 13+), or READ_EXTERNAL_STORAGE (Android 12 and below):</strong> Required to load and display photos and videos in the gallery.</li>
+          <li><strong>READ_MEDIA_VISUAL_USER_SELECTED (Android 14+):</strong> Supported if you choose to grant access to selected photos and videos only.</li>
+          <li><strong>Write, delete, and Trash requests:</strong> Handled through Android scoped storage and system confirmation dialogs, including <code>MediaStore.createTrashRequest</code> and <code>MediaStore.createDeleteRequest</code>, when editing, restoring, or deleting files.</li>
+        </ul>
+
+        <h3>5. Data Retention and Deletion</h3>
         <p>
-          The app does not send your media or personal information to the
-          Service Provider or third parties. If you choose to share a file
-          using an Android sharing feature, that sharing is handled by the
-          app or service you select.
+          Because D Gallery operates locally on your device, you have control
+          over your data.
         </p>
+        <ul>
+          <li><strong>Media files:</strong> Deleting or restoring files moves them through your device's system Trash. Files are permanently removed only after your confirmation.</li>
+          <li><strong>App data:</strong> Clearing the app's storage or uninstalling D Gallery removes locally stored app preferences, cache, and Room database records, such as edit recipes and hidden-item flags.</li>
+        </ul>
 
-        <h3>Your Rights and Permission Controls</h3>
-        <p>
-          You can withdraw the app's media permissions at any time in Android
-          settings. If access is not granted, some gallery features may not
-          work. Since the Service Provider does not receive personal
-          information from the app, there is no server-held app data for the
-          Service Provider to access, correct, or delete.
-        </p>
-
-        <h3>Data Retention</h3>
-        <p>
-          D Gallery does not upload media or personal information to a
-          Service-Provider-operated server. Media files remain on your device
-          and are managed through Android's storage controls.
-        </p>
-
-        <h3>Children</h3>
+        <h3>6. Children's Privacy</h3>
         <p>
           D Gallery does not knowingly collect personal information from
-          children or anyone else.
+          children or any other users, as all data processing happens locally
+          on the user's device.
         </p>
 
-        <h3>Security</h3>
+        <h3>7. Security</h3>
         <p>
-          D Gallery works with media stored on your device. Keep your device
-          and Android permissions protected to control access to that media.
+          Because your photos, videos, and edits do not leave your device,
+          their security is protected by Android's built-in storage isolation
+          and your device lock mechanisms.
         </p>
 
-        <h3>Changes</h3>
+        <h3>8. Changes to This Privacy Policy</h3>
         <p>
-          The Service Provider may update this Privacy Policy from time to
-          time. Any updated version will be posted on this page with a revised
+          We may update this Privacy Policy if app features change, for
+          example if optional third-party services or ads are introduced in a
+          future release. Updates will be posted at this URL with a revised
           effective date.
         </p>
-        <p>This privacy policy is effective as of 2026-12-30.</p>
+        <p>This Privacy Policy is effective as of December 30, 2026.</p>
 
         <h3>Contact Us</h3>
         <p>
